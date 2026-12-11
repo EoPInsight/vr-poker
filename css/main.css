@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0e1016; color: #eef1f6; font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; overflow: hidden; }
+canvas { display: block; }
+#lobby { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(420px, 92vw); padding: 28px; border-radius: 18px; background: rgba(18, 22, 32, 0.92); border: 1px solid #2c3446; box-shadow: 0 20px 60px rgba(0,0,0,.5); z-index: 2; }
+#lobby.mini { top: 12px; left: 12px; transform: none; width: 300px; padding: 14px 16px; }
+#lobby.mini h1, #lobby.mini .sub, #lobby.mini .hint { display: none; }
+h1 { margin: 0 0 4px; font-size: 28px; }
+.sub { margin: 0 0 20px; color: #9aa6bd; font-size: 14px; }
+label { display: block; margin-bottom: 12px; font-size: 14px; color: #c7cfdd; }
+label input:not([type=checkbox]) { display: block; width: 100%; margin-top: 6px; }
+.check { display: flex; gap: 8px; align-items: center; }
+input { font: inherit; font-size: 18px; padding: 10px 12px; border-radius: 10px; border: 1px solid #39435a; background: #0b0e15; color: #fff; }
+button { font: inherit; font-size: 17px; font-weight: 700; padding: 12px 16px; border-radius: 10px; border: 0; background: #2b3550; color: #fff; cursor: pointer; }
+button.primary { width: 100%; background: #d9a441; color: #1a1205; }
+button:disabled { opacity: .5; cursor: default; }
+.or { text-align: center; color: #6f7a91; margin: 14px 0; font-size: 13px; }
+.row { display: flex; gap: 8px; }
+.row input { flex: 1; min-width: 0; letter-spacing: 4px; text-align: center; }
+#room-code-box { font-size: 15px; color: #9aa6bd; }
+#room-code { display: block; font-size: 44px; letter-spacing: 10px; color: #f1c46b; }
+#lobby.mini #room-code { font-size: 24px; letter-spacing: 6px; display: inline; margin-left: 6px; }
+#status { min-height: 22px; color: #c7cfdd; }
+.hint { color: #6f7a91; font-size: 13px; margin-bottom: 0; }
+#hud { position: fixed; right: 12px; bottom: 12px; font-size: 12px; color: #6f7a91; }

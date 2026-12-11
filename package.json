@@ -1,0 +1,16 @@
+{
+  "name": "vr-poker",
+  "version": "1.0.0",
+  "description": "Quest VR 1:1 poker",
+  "scripts": {
+    "test": "node tests/poker-test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "peerjs": "^1.5.4",
+    "three": "^0.170.0"
+  },
+  "type": "module"
+}

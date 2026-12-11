@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR 포커 — 1:1 홀덤</title>
+<link rel="stylesheet" href="css/main.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="lobby">
+  <h1>🃏 VR 포커</h1>
+  <p class="sub">1:1 텍사스 홀덤 · 퀘스트 2/3 · 가상 칩 전용</p>
+
+  <div id="step-start">
+    <label>내 이름 <input id="name" maxlength="8" placeholder="예: 원준"></label>
+    <label class="check"><input type="checkbox" id="voice" checked> 음성채팅 켜기 (마이크 허용 필요)</label>
+    <button id="btn-host" class="primary">방 만들기</button>
+    <div class="or">또는</div>
+    <div class="row">
+      <input id="code" inputmode="numeric" maxlength="4" placeholder="방 코드 4자리">
+      <button id="btn-join">참가하기</button>
+    </div>
+  </div>
+
+  <div id="step-room" hidden>
+    <div id="room-code-box">방 코드 <b id="room-code">----</b></div>
+    <p id="status">준비 중…</p>
+    <button id="btn-vr" class="primary" hidden>🥽 VR 시작</button>
+    <p class="hint">VR 없이 이 화면에서 마우스로도 플레이할 수 있어.</p>
+  </div>
+</div>
+<div id="hud"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
